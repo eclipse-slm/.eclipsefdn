@@ -315,6 +315,12 @@ orgs.newOrg('dt.slm', 'eclipse-slm') {
       delete_branch_on_merge: false,
       web_commit_signoff_required: false,
     },
+    orgs.newRepo('slm-ansible-service') {
+      allow_merge_commit: true,
+      allow_update_branch: false,
+      delete_branch_on_merge: false,
+      web_commit_signoff_required: false,
+    },
     orgs.newRepo('slm-cc-base') {
       allow_merge_commit: true,
       allow_update_branch: false,
@@ -377,6 +383,12 @@ orgs.newOrg('dt.slm', 'eclipse-slm') {
       delete_branch_on_merge: false,
       web_commit_signoff_required: false,
     },
+    orgs.newRepo('slm-installer') {
+      allow_merge_commit: true,
+      allow_update_branch: false,
+      delete_branch_on_merge: false,
+      web_commit_signoff_required: false,
+    },
     orgs.newRepo('slm-monitoring-prometheus-aas') {
       allow_merge_commit: true,
       allow_update_branch: false,
@@ -396,6 +408,12 @@ orgs.newOrg('dt.slm', 'eclipse-slm') {
       default_branch: "master",
       delete_branch_on_merge: false,
       description: "slm-pr-webcams",
+      web_commit_signoff_required: false,
+    },
+    orgs.newRepo('slm-stack') {
+      allow_merge_commit: true,
+      allow_update_branch: false,
+      delete_branch_on_merge: false,
       web_commit_signoff_required: false,
     },
     orgs.newRepo('slm-terraform') {
